@@ -12,7 +12,7 @@ author: roger-gonzalez
   + Pocitos (WhatsApp): [097 503 310](https://wa.me/59897503310)
   + Centro (fijo): [2903 2600](tel:29032600)
   + Centro (WhatsApp): [097 731 111](https://wa.me/59897731111)
-  + Malvín (fijo): [2618 1602](tel:26181602)
+  + Malvín (fijo): [2618 6002](tel:26186002)
   + Malvín (WhatsApp): [097 987 000](https://wa.me/59897987000)
 - 🌎 Direccion:
   + [Gabriel Pereira 3137 (Pocitos)](https://www.openstreetmap.org/search?query=Gabriel+Pereira+3137+Montevideo)

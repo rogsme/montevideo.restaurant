@@ -20,8 +20,8 @@ author: roger-gonzalez
   + [Centro: Ejido 1301 esq. San José](https://www.google.com/maps/search/Rudy+Burgers+Ejido+1301+Montevideo)
   + [Prado: Av. Joaquín Suárez 3789](https://www.google.com/maps/search/Rudy+Burgers+Av+Joaquin+Suarez+3789+Montevideo)
 - 🕜 Horario:
-  + 📅 Todos los días de 11:30 a 23:30 hs.
-  + 📅 Viernes y sábados hasta 00:30 hs.
+  + 📅 Todos los días de 11:30 a 00:00 hs.
+  + 📅 Viernes y sábados hasta 01:00 hs.
 - 🤑 Forma de pago: Efectivo / POS
 - 🌐 Pagina web / Menu: https://rudyburgers.com/
 

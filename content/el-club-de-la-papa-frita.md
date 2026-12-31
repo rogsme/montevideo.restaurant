@@ -14,6 +14,7 @@ author: roger-gonzalez
   + Malvin: [26195359](tel:26195359) / [26138445](tel:26138445)
   + 8 de Octubre: [24879175](tel:24879175) / [24816819](tel:24816819)
   + Unión: [25051254](tel:25051254)
+  + Centro: [094549909](tel:094549909)
 - 🌎 Direccion:
   + Malvin: [Av. Enrique Legrand 5161 esq. Misouri](https://www.google.com/maps/place/El+Club+de+la+Papa+Frita+Malv%C3%ADn/@-34.8904959,-56.0991326,17z/data=!4m13!1m7!3m6!1s0x959f86c3fcf079cd:0xa698514c04b552bf!2sAvenida+Enrique+Legrand+5161,+11400+Montevideo,+Departamento+de+Montevideo!3b1!8m2!3d-34.8904959!4d-56.0969439!3m4!1s0x959f872d67015407:0x9329eb887cd8efcc!8m2!3d-34.8905761!4d-56.0969473)
   + Parque Batlle: [Av. Gral. Rivera 2403](https://www.google.com.uy/maps/place/Av.+Gral.+Rivera+2403,+11600+Montevideo/@-34.9023648,-56.1655051,17z/data=!3m1!4b1!4m5!3m4!1s0x959f81a95ceac50f:0xb52f0af19a2ff0b!8m2!3d-34.9023648!4d-56.1633164)
@@ -21,13 +22,10 @@ author: roger-gonzalez
   + Unión: [Av. 8 de Octubre 3650 esq. Comercio](https://www.google.com/maps/search/El+Club+de+la+Papa+Frita+8+de+Octubre+3650+Montevideo)
   + Centro: [Av. 18 de Julio 1261 esq. Yi](https://www.google.com/maps/search/El+Club+de+la+Papa+Frita+18+de+Julio+1261+Montevideo)
 - 🕜 Horario:
-  + Parque Batlle, Malvin y 8 de Octubre:
-    + 📅 Domingo - Jueves: 09:00 - 01:00
-    + 📅 Viernes - Sabado: 09:00 - 02:00
-  + Unión y Centro:
-    + 📅 Domingo - Jueves: 08:00 - 00:00
-    + 📅 Viernes - Sabado: 08:00 - 01:00
+  + 📅 Domingo - Jueves: 09:00 - 01:00
+  + 📅 Viernes - Sabado: 09:00 - 02:00
 - 🤑 Forma de pago: Efectivo / POS
+- 🌐 Menu completo: https://mito.com.uy/Club/Carta.pdf
 
 ## Menu
 
